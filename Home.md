@@ -1,4 +1,4 @@
-# SXDM - Version 1.1
+# SXDM - Version 0.5
 ## By: William Judge
 
 ### Introduction
