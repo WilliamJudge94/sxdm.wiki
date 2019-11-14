@@ -1,4 +1,4 @@
-# SXDM - Version 0.5
+# SXDM - Wiki Doc Version Depreciated - Please See https://sxdm.readthedocs.io/en/latest/
 ## By: William Judge
 
 ### Introduction
